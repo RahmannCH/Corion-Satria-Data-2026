@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Outfit', system-ui, sans-serif;
+  
+  --color-primary: #3b82f6; /* Blue 500 */
+  --color-primary-focus: #1d4ed8; /* Blue 700 */
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b; /* Amber 500 for better contrast than yellow */
+  --color-success: #10b981; /* Emerald 500 */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased font-sans m-0 p-0;
+  }
+}
+
+/* Leaflet map styles overriding for dark theme integration */
+.leaflet-container {
+  background-color: #0f172a !important;
+  font-family: 'Inter', sans-serif;
+}
+.leaflet-popup-content-wrapper {
+  @apply bg-slate-800 text-slate-100 rounded-lg shadow-[0_0_20px_rgba(59,130,246,0.15)] border border-slate-700;
+}
+.leaflet-popup-tip {
+  @apply bg-slate-800;
+}
